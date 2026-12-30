@@ -20,7 +20,7 @@ concurrency:
 env:
   CARGO_TERM_COLOR: always
   # renovate: datasource=crate depName=cargo-vet versioning=semver
-  CARGO_VET_VERSION: 0.10.3
+  CARGO_VET_VERSION: 0.10.5
   # renovate: datasource=crate depName=cargo-audit versioning=semver
   CARGO_AUDIT_VERSION: 0.23.0
   EXTRA_NIGHTLY_FLAGS: "-Zcrate-attr=feature(strict_provenance_lints,unqualified_local_imports,must_not_suspend,multiple_supertrait_upcastable,non_exhaustive_omitted_patterns_lint,supertrait_item_shadowing)"
