@@ -24,3 +24,9 @@ notes = """
 Small diff, very simple. In `for_suffix`, if `start_position` exceeds the
 target's length, it is set to the target's length. Looks good to me.
 """
+
+[[audits.url]]
+who = "hashcatHitman <155700084+hashcatHitman@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "2.5.8 -> 2.5.9"
+notes = "Seems fine to me. Nothing out of the ordinary or any new unsafe."
