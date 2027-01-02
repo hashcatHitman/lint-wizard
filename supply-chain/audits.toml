@@ -15,3 +15,12 @@ who = "hashcatHitman <155700084+hashcatHitman@users.noreply.github.com>"
 criteria = "safe-to-deploy"
 delta = "0.9.1 -> 0.9.2"
 notes = "Small and simple update with no concerns."
+
+[[audits.form_urlencoded]]
+who = "hashcatHitman <155700084+hashcatHitman@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "1.2.2 -> 1.2.3"
+notes = """
+Small diff, very simple. In `for_suffix`, if `start_position` exceeds the
+target's length, it is set to the target's length. Looks good to me.
+"""
